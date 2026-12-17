@@ -414,6 +414,7 @@ memoryBarrierShared();
 - [Nvidia Rubin架构分析预览](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247499289&idx=1&sn=5282e645a76567ef1b5ba420c2400de0)
 - [Intel新上市Arc显卡要求的Resizable BAR是什么？](https://zhuanlan.zhihu.com/p/531315203)
 - [一文读懂 GPU 通信互联技术](https://mp.weixin.qq.com/s?__biz=MzAxMDA1NjMwMQ==&mid=2651801465&idx=1&sn=aa14929ba4335cff8fec3f261ed65d51&chksm=80adc07bb7da496d2aa1f8f31aa8812e3e7bf37a8212173c0ef1664781484b8b0e96f3ead5f4)
+- [N 卡与 A 卡终于「共享显存」了？先别急着高兴](https://mp.weixin.qq.com/s?__biz=MjM5NTE3Nzk4MQ==&mid=2651252528&idx=1&sn=f0ab3c4ca26d6a746367142b99a051ee)
 - [ROPs and TMUs What is it?](https://www.techpowerup.com/forums/threads/rops-and-tmus-what-is-it.227596/)
 - What is ROP in GPU architecture?
 
